@@ -5,10 +5,11 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Rush Hour</title>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.6.1/p5.min.js"></script>
-        <script src="app.js?bust=3"></script>
-        <link rel="stylesheet" type="text/css" href="style.css?bust=3">
+        <script src="vendor/jquery-3.3.1.min.js"></script>
+        <script src="vendor/p5-0.6.1.min.js"></script>
+        <script src="puzzles.js"></script>
+        <script src="app.js"></script>
+        <link rel="stylesheet" type="text/css" href="style.css">
     </head>
     <body>
         <div id="view"></div>
@@ -23,6 +24,7 @@
                 <button id="resetButton">Reset</button>
                 <button id="undoButton">Undo</button>
             </div>
+            <div class="puzzle-status" id="puzzleStatus" role="status"></div>
         </div>
     </body>
 </html>

@@ -29,6 +29,12 @@ body {
     margin-top: 8px;
 }
 
+.puzzle-status {
+    font-size: 13px;
+    line-height: 16px;
+    margin-top: 4px;
+}
+
 .label {
     font-size: 14px;
     line-height: 24px;

@@ -1,0 +1,14 @@
+Rush web library notices
+
+jQuery 3.3.1 (MIT), including the Sizzle selector engine (MIT)
+Copyright JS Foundation and other contributors. The published npm package
+contains dist/jquery.min.js, LICENSE.txt, and external/sizzle/LICENSE.txt.
+https://registry.npmjs.org/jquery/-/jquery-3.3.1.tgz
+
+p5.js 0.6.1 (GNU LGPL 2.1)
+The published npm package contains lib/p5.min.js, its corresponding
+unminified lib/p5.js, and license.txt.
+https://registry.npmjs.org/p5/-/p5-0.6.1.tgz
+
+The `.min.js` files are copied verbatim from these versioned packages.
+See SHA256SUMS.txt for the SHA-256 hashes of the vendored files and licenses.
