@@ -499,10 +499,24 @@ View.prototype.draw = function() {
 
 //
 
-function randomBoard() {
-    $.getJSON("https://www.michaelfogleman.com/rushserver/random.json", function(data) {
-        location.hash = data.desc + "/" + data.moves;
-    });
+async function randomBoard() {
+    var button = $('#randomButton');
+    var status = $('#puzzleStatus');
+    button.prop('disabled', true);
+    status.text('Loading puzzles…');
+    try {
+        var puzzles = await loadPuzzlePack();
+        var current = location.hash.substring(1).split('/', 1)[0];
+        var puzzle = selectPuzzle(puzzles, current);
+        location.hash = puzzle.desc + '/' + puzzle.moves;
+        button.text('Random');
+        status.text('');
+    } catch (error) {
+        button.text('Retry');
+        status.text('Could not load puzzles.');
+    } finally {
+        button.prop('disabled', false);
+    }
 }
 
 var view = new View();
