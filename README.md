@@ -32,3 +32,7 @@ The C++ code "solves" the entire game - identifying all "interesting" puzzles th
 The JavaScript code is for the online player.
 
 ![51](https://www.michaelfogleman.com/static/rush/puzzle51.png)
+
+## Funny Games release channel
+
+The `R2 release` workflow checks and builds the game once, freezes its exact release prefix, smoke-tests an object-store-style server, and uploads the artifact. Only a trusted default-branch push publishes to the game-specific R2 bucket. Production AWS_ACCESS_KEY_ID/AWS_SECRET_ACCESS_KEY secrets are environment-scoped to one bucket. Uploads do not automatically promote the portal catalog; review and pin the ready receipt in the control repository. Complete versioned entrypoints end in `index.html`; old releases are retained for rollback and installed PWAs.
